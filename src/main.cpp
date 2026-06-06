@@ -410,8 +410,7 @@ int main(){
 		cout<<"Choose the module: ";
 		cin>>ans;
 		while (0>=ans or ans>5){
-			cout<<"Invalid choice";
-			cout<<"Please enter a valid choice: ";
+			cout<<"Invalid choice. Please enter a valid choice: ";
 			cin>>ans;
 		}
 		if (ans==1){
