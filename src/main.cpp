@@ -398,7 +398,7 @@ void conv_kmh_mph(float kmh){
 int main(){
 	while (1==1){
 		int ans;
-		cout<<"Note: [CTRL+C] to cancel. This is beta version. Please Report bugs at: projectariston@proton.me\n";
+		cout<<"Note: [CTRL+C] to cancel. This is beta version. Please report bugs at: projectariston@proton.me\n";
 		cout<<"===================================================================\n";
 		cout<<"			WELCOME TO PROJECT ARISTON\n";
 		cout<<"===================================================================\n";
